@@ -6,6 +6,9 @@
   "description": "",
   "license": "MIT",
   "homepage": "https://github.com/Warashi/unplugin-moonbit#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Warashi/unplugin-moonbit.git"
