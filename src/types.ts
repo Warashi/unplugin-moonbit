@@ -6,12 +6,6 @@ export interface Options {
   root?: string;
 
   /**
-   * Whether to start `moon build --watch` subprocess
-   * @default true in dev mode
-   */
-  watch?: boolean;
-
-  /**
    * Build mode: "release" or "debug"
    * @default "release"
    */
