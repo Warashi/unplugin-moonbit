@@ -2,6 +2,15 @@
 
 [![NPM version](https://img.shields.io/npm/v/@warashi/unplugin-moonbit?color=a1b858&label=)](https://www.npmjs.com/package/@warashi/unplugin-moonbit)
 
+Unplugin plugin for MoonBit projects. Supports both JS and WASM-GC backends.
+
+This project is highly inspired by [vite-plugin-moonbit](https://github.com/mizchi/vite-plugin-moonbit).
+
+## Features
+
+- Import resolution via `mbt:` prefix
+- JS and WASM-GC backend support
+
 ## Install
 
 ```bash
