@@ -1,11 +1,11 @@
-# unplugin-moonbit
+# @warashi/unplugin-moonbit
 
-[![NPM version](https://img.shields.io/npm/v/unplugin-moonbit?color=a1b858&label=)](https://www.npmjs.com/package/unplugin-moonbit)
+[![NPM version](https://img.shields.io/npm/v/@warashi/unplugin-moonbit?color=a1b858&label=)](https://www.npmjs.com/package/@warashi/unplugin-moonbit)
 
 ## Install
 
 ```bash
-npm i unplugin-moonbit
+npm i @warashi/unplugin-moonbit
 ```
 
 <details>
@@ -13,11 +13,11 @@ npm i unplugin-moonbit
 
 ```ts
 // vite.config.ts
-import Starter from 'unplugin-moonbit/vite'
+import Moonbit from '@warashi/unplugin-moonbit/vite'
 
 export default defineConfig({
   plugins: [
-    Starter({ /* options */ }),
+    Moonbit({ /* options */ }),
   ],
 })
 ```
@@ -29,11 +29,11 @@ export default defineConfig({
 
 ```ts
 // rollup.config.js
-import Starter from 'unplugin-moonbit/rollup'
+import Moonbit from '@warashi/unplugin-moonbit/rollup'
 
 export default {
   plugins: [
-    Starter({ /* options */ }),
+    Moonbit({ /* options */ }),
   ],
 }
 ```
@@ -48,7 +48,7 @@ export default {
 module.exports = {
   /* ... */
   plugins: [
-    require('unplugin-moonbit/webpack')({ /* options */ })
+    require('@warashi/unplugin-moonbit/webpack')({ /* options */ })
   ]
 }
 ```
@@ -62,7 +62,7 @@ module.exports = {
 // nuxt.config.js
 export default defineNuxtConfig({
   modules: [
-    ['unplugin-moonbit/nuxt', { /* options */ }],
+    ['@warashi/unplugin-moonbit/nuxt', { /* options */ }],
   ],
 })
 ```
@@ -79,7 +79,7 @@ export default defineNuxtConfig({
 module.exports = {
   configureWebpack: {
     plugins: [
-      require('unplugin-moonbit/webpack')({ /* options */ }),
+      require('@warashi/unplugin-moonbit/webpack')({ /* options */ }),
     ],
   },
 }
@@ -93,10 +93,10 @@ module.exports = {
 ```ts
 // esbuild.config.js
 import { build } from 'esbuild'
-import Starter from 'unplugin-moonbit/esbuild'
+import Moonbit from '@warashi/unplugin-moonbit/esbuild'
 
 build({
-  plugins: [Starter()],
+  plugins: [Moonbit()],
 })
 ```
 
